@@ -1,5 +1,5 @@
 # Python program to check if year is a leap year or not
-
+#This code is from https://www.programiz.com/python-programming/examples/leap-year
 year = 2000
 
 # To get year (integer input) from the user
