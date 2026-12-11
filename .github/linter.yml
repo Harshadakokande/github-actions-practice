@@ -11,6 +11,7 @@ on:
 jobs:
   code:
     runs-on: ubuntu-latest
+    #this step will automatically clone the code of the current branch into the runner
     steps:
       - name: Checkout/clone the code
-        run: 
+        uses: actions/checkout@v7
